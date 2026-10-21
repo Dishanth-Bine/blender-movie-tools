@@ -1,0 +1,13 @@
+downloads/
+renders/
+assets/
+characters/
+input_pics/
+photos/
+scenes/
+smoke_test.blend*
+__pycache__/
+tools/pylib/
+*.blend
+*.blend1
+*.zip
